@@ -86,5 +86,19 @@ M1-M5 SELF-CHECK (coordinator to re-verify at S4)
     dengzy1998 is the linked login, and previous entries passed without a
     claim file (verify with kit check).
 
-GRADE-LOCAL RESULT
-  (filled in after the final grade-local run on the pushed repo)
+GRADE-LOCAL RESULT (kit, --driver process, on commit 0c7904ba7d3316ae3897d9b6e10bf3ad307588ee)
+  status finished; L1 regrade reproduced byte for byte (determinism confirmed
+  by the grader itself, not just the local harness).
+  score     1,046,432,164,935 pBTC (1.0464 BTC)
+  final BTC 1,068,910,561,378 pBTC (1.0689 BTC)
+  worst drawdown 21,029 ppm (2.10%)
+  trading   5 trades (ETH 1, SOL 1, RAY 3), 0 of 864 decisions rejected,
+    fees 7,400,608,743 pBTC (0.0074 BTC)
+  bar       met (trades ok)
+  eligible  ranked yes, prize no, efficiency no (no_transcripts, cost_unpriced)
+    — expected: transcripts are attached by the coordinator at submission.
+  Exact match with the local simulator's numbers (score, final, DD, trades,
+  fees all identical), so the local backtest harness is a faithful replica.
+  Momentum baseline (same grader): score 0.6209, final 0.7880, DD 21.20%,
+    440 trades. Hold baseline: score 1.0000, 0 trades, bar NOT met.
+  M5: grade-local 1.0464 >= momentum 0.6209 and >= hold 1.0000. PASS.
