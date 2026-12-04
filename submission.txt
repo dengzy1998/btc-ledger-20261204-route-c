@@ -102,3 +102,14 @@ GRADE-LOCAL RESULT (kit, --driver process, on commit 0c7904ba7d3316ae3897d9b6e10
   Momentum baseline (same grader): score 0.6209, final 0.7880, DD 21.20%,
     440 trades. Hold baseline: score 1.0000, 0 trades, bar NOT met.
   M5: grade-local 1.0464 >= momentum 0.6209 and >= hold 1.0000. PASS.
+
+## S4 SUBMITTED (coordinator, 2026-12-05 01:49 CST)
+- Submission: 01a2422d-15ee-75b5-a966-b96fc082d691 ("Regime-Switching Hybrid — BTC Ledger Bot")
+- Repo: https://github.com/dengzy1998/btc-ledger-20261204-route-c @ 165074d4e87e80c2181d8b31f7cd250a6f55051f
+- Receipt: server_time 2026-12-04T17:49:40.710Z. Signed by wallet EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg.
+- Claim code: AF-VR72M-9GCBJ-61Y3G-BCEPP — DO NOT CLAIM (needs Zhiyong's approval each time).
+- Kit check (local, on 165074d): 16 passed, 0 failed, 3 skipped, 5 at submission. thinking_reproduces 95.3% (511/536 authored, 0 pasted). Server status check: all transcript-gate checks pass.
+- First submit attempt (commit 4926e79) refused HTTP 422: repo_owner (no .makefun/owner.json; account made with keypair, no GitHub login linked) + repo_about (no homepage/topics). Fixed per RULES.txt claim-file section: added .makefun/owner.json (account wallet) + set repo About (homepage = bounty URL, topics makefun/ai-agents/bounties/trading). Resubmit accepted.
+- Practice grade-local (coordinator-verified): score 1.0464 BTC, final 1.0689, DD 2.10%, 5 trades; momentum baseline 0.6209. Routes A 0.9593 / B 0.9866 also built (repos route-a @2dc3385f, route-b @c7c67d30) — C is the submitted champion.
+- S5: read dev provisional score + verdict within 12h of submission (by Dec 5 13:49 CST); entries close Dec 11 12:00Z; final window starts Dec 11 12:00Z; result due 2027-01-05T12:00:00Z. Escrow EVbspFakkoJersr5LoFS5o9UDoTZQ1wosVcKKPSawsib (mainnet).
+- Basis: Zhiyong 2026-12-03 blanket approval ("以后能参加的竞赛，全部放行").
